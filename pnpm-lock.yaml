@@ -8,7 +8,7 @@ overrides:
   next>postcss: 8.5.32
   sucrase>glob: 14.0.3
   '@esbuild-kit/core-utils>esbuild': 0.25.12
-  '@ai-sdk/provider-utils>undici': 6.29.1
+  '@ai-sdk/provider-utils>undici': 6.29.2
   '@tailwindcss/typography>postcss-selector-parser': 6.1.5
   yaml@<2.8.3: 2.9.1
 
@@ -1997,8 +1997,8 @@ packages:
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
-  undici@6.29.1:
-    resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
+  undici@6.29.2:
+    resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
   unified@11.0.5:
@@ -2056,7 +2056,7 @@ snapshots:
       '@ai-sdk/provider': 2.0.5
       '@standard-schema/spec': 1.1.0
       eventsource-parser: 3.1.1
-      undici: 6.29.1
+      undici: 6.29.2
       zod: 4.6.7
 
   '@ai-sdk/provider@2.0.5':
@@ -3577,7 +3577,7 @@ snapshots:
 
   undici-types@6.21.0: {}
 
-  undici@6.29.1: {}
+  undici@6.29.2: {}
 
   unified@11.0.5:
     dependencies:
